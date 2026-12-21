@@ -5,20 +5,20 @@
 class Rvq < Formula
   desc "RouteViews query CLI: snapshots and ASN announcement diffs"
   homepage "https://github.com/buraglio/rvq"
-  version "0.1.3"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/buraglio/rvq/releases/download/v0.1.3/rvq_0.1.3_darwin_amd64.tar.gz"
-      sha256 "7e7729f6189ae3e65a51de5e983e81a3ba74328932102a7f189857bc53c627bb"
+      url "https://github.com/buraglio/rvq/releases/download/v0.2.0/rvq_0.2.0_darwin_amd64.tar.gz"
+      sha256 "cc4b9c478443da06b8df6b2bb19ed13d4201b7bb3f763277c46e36f27ba42d22"
 
       define_method(:install) do
         bin.install "rvq"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/buraglio/rvq/releases/download/v0.1.3/rvq_0.1.3_darwin_arm64.tar.gz"
-      sha256 "d002bafe03a4bdcc49cbaddf1b3cac41f464c7ce2e0cac9f401e436bcfea16a4"
+      url "https://github.com/buraglio/rvq/releases/download/v0.2.0/rvq_0.2.0_darwin_arm64.tar.gz"
+      sha256 "c151353097ab9e37754253e7be39e399a39607d517eca198a08340fe8b5fc63e"
 
       define_method(:install) do
         bin.install "rvq"
@@ -28,22 +28,22 @@ class Rvq < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/buraglio/rvq/releases/download/v0.1.3/rvq_0.1.3_linux_amd64.tar.gz"
-      sha256 "e8a2574301aee67de05c29e6523705faf693bda6fe54bc6347c9232f1a738700"
+      url "https://github.com/buraglio/rvq/releases/download/v0.2.0/rvq_0.2.0_linux_amd64.tar.gz"
+      sha256 "cf3dae33bb74a8bf8bebcb910d71381d5cfd60ca3fa0f967a83772c14aa2f917"
       define_method(:install) do
         bin.install "rvq"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/buraglio/rvq/releases/download/v0.1.3/rvq_0.1.3_linux_arm.tar.gz"
-      sha256 "608d1ca7771711a841f37a451a10ebd14da11c259893200bbf1cd368ed43d437"
+      url "https://github.com/buraglio/rvq/releases/download/v0.2.0/rvq_0.2.0_linux_arm.tar.gz"
+      sha256 "5dc2d920aec8dcbf282270052547e557b7ab99d0a3e635696103deb0c8c7406f"
       define_method(:install) do
         bin.install "rvq"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/buraglio/rvq/releases/download/v0.1.3/rvq_0.1.3_linux_arm64.tar.gz"
-      sha256 "a0340662409bc334c7621f693f4e631eccebd5203666cca0c0ca76ab71535562"
+      url "https://github.com/buraglio/rvq/releases/download/v0.2.0/rvq_0.2.0_linux_arm64.tar.gz"
+      sha256 "c6632a6346c30b1f5cdbac9f5845bb0885a479423679ab193a615eab20d102a6"
       define_method(:install) do
         bin.install "rvq"
       end
